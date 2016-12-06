@@ -4,9 +4,9 @@
   "description": "This example features:",
   "main": "index.js",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "next": "*"
@@ -14,6 +14,6 @@
   "author": "",
   "license": "ISC",
   "next": {
-    "cdn": false
+    "cdn": true
   }
 }
