@@ -17,7 +17,7 @@
     "next": "./dist/bin/next"
   },
   "scripts": {
-    "build": "gulp",
+    "build": "node init && gulp",
     "pretest": "npm run lint",
     "test": "gulp test",
     "html-report": "nyc report --temp-directory=./coverage --reporter=html",
