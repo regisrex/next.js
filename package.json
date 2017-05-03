@@ -20,7 +20,7 @@
     "next": "./dist/bin/next"
   },
   "scripts": {
-    "build": "fly",
+    "build": "node init && fly",
     "release": "fly release",
     "pretestonly": "fly pretest",
     "testonly": "cross-env NODE_PATH=test/lib jest \\.test.js",

@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
-  "author": "Thomas Lindstrøm <t@hom.as>",
+  "author": "Thomas Lindstr\u00f8m <t@hom.as>",
   "license": "ISC",
   "dependencies": {
     "babel-plugin-wrap-in-js": "^1.1.1",

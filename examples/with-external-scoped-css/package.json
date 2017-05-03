@@ -5,11 +5,11 @@
   "license": "ISC",
   "author": "",
   "scripts": {
-    "start": "next",
-    "build": "next build",
-    "run": "next start"
+    "start": "node init && next",
+    "build": "node init && next build",
+    "run": "node init && next start"
   },
-  "dependencies":{
+  "dependencies": {
     "next": "latest",
     "react": "^15.4.2",
     "react-dom": "^15.4.2"
