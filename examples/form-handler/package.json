@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "next start -p 8000",
-    "dev": "node server.js",
-    "build": "next build"
+    "start": "node init && next start -p 8000",
+    "dev": "node init && node server.js",
+    "build": "node init && next build"
   },
   "keywords": [],
   "author": "",

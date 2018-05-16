@@ -10,11 +10,11 @@
     "serve": "^5.2.2"
   },
   "scripts": {
-    "dev": "node .",
-    "build": "next build",
+    "dev": "node init && node .",
+    "build": "node init && next build",
     "preexport": "npm run build",
     "export": "next export",
     "prestart": "npm run export",
-    "start": "serve out"
+    "start": "node init && serve out"
   }
 }

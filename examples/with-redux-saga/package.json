@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "license": "ISC",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "es6-promise": "4.1.1",

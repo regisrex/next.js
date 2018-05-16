@@ -9,8 +9,8 @@
     "react-uwp": "^1.0.9"
   },
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   }
 }

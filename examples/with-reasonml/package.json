@@ -2,9 +2,9 @@
   "name": "with-reasonml",
   "version": "1.0.0",
   "scripts": {
-    "dev": "concurrently \"bsb -clean-world -make-world -w\" \"next dev\"",
-    "build": "bsb -clean-world -make-world && next build",
-    "start": "next start"
+    "dev": "node init && concurrently \"bsb -clean-world -make-world -w\" \"next dev\"",
+    "build": "node init && bsb -clean-world -make-world && next build",
+    "start": "node init && next start"
   },
   "license": "ISC",
   "dependencies": {

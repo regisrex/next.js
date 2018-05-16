@@ -2,8 +2,8 @@
   "name": "with-sw-precache",
   "version": "1.0.0",
   "scripts": {
-    "build": "next build",
-    "start": "NODE_ENV=production node server.js"
+    "build": "node init && next build",
+    "start": "node init && NODE_ENV=production node server.js"
   },
   "dependencies": {
     "next": "latest",

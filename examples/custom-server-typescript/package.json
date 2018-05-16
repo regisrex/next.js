@@ -1,8 +1,8 @@
 {
   "scripts": {
-    "dev": "nodemon server/index.ts",
-    "build": "next build && tsc --project tsconfig.server.json",
-    "start": "NODE_ENV=production node production-server/index.js"
+    "dev": "node init && nodemon server/index.ts",
+    "build": "node init && next build && tsc --project tsconfig.server.json",
+    "start": "node init && NODE_ENV=production node production-server/index.js"
   },
   "dependencies": {
     "next": "latest",

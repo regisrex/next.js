@@ -2,12 +2,12 @@
   "name": "with-markdown",
   "version": "1.0.0",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
-    "markdown-in-js": "1.1.3",    
+    "markdown-in-js": "1.1.3",
     "next": "latest",
     "react": "^16.0.0",
     "react-dom": "^16.0.0"

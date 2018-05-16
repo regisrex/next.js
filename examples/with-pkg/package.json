@@ -2,13 +2,13 @@
   "name": "with-pkg",
   "version": "1.0.0",
   "bin": "index.js",
-  "author": "Sergio Daniel Xalambrí <sergiodxa@gmail.com>",
+  "author": "Sergio Daniel Xalambr\u00ed <sergiodxa@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "dev": "node server.js",
-    "build": "next build",
+    "dev": "node init && node server.js",
+    "build": "node init && next build",
     "prestart": "npm run build",
-    "start": "NODE_ENV=production node server.js",
+    "start": "node init && NODE_ENV=production node server.js",
     "predist": "npm run build",
     "dist": "pkg . --out-dir dist"
   },

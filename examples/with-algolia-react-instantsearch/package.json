@@ -1,9 +1,9 @@
 {
   "name": "create-next-example-app",
   "scripts": {
-    "dev": "next",
-    "build": "NODE_ENV=development next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && NODE_ENV=development next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "css-loader": "^0.28.1",

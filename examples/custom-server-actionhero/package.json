@@ -12,6 +12,6 @@
     "ws": "^4.1.0"
   },
   "scripts": {
-    "start": "actionhero start"
+    "start": "node init && actionhero start"
   }
 }

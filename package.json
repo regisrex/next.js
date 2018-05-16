@@ -1,6 +1,6 @@
 {
   "name": "next",
-  "version": "6.0.3-canary.1",
+  "version": "6.0.3",
   "description": "Minimalistic framework for server-rendered React applications",
   "main": "./dist/server/next.js",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "next": "./dist/bin/next"
   },
   "scripts": {
-    "build": "taskr",
+    "build": "node init && taskr",
     "release": "taskr release",
     "pretestonly": "taskr pretest",
     "testonly": "cross-env NODE_PATH=test/lib jest \\.test.js",

@@ -4,10 +4,10 @@
   "description": "This example features:",
   "main": "index.js",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
+    "dev": "node init && next",
+    "build": "node init && next build",
     "export": "next export",
-    "start": "next start"
+    "start": "node init && next start"
   },
   "dependencies": {
     "next": "latest",

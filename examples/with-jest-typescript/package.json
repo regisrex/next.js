@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "scripts": {
     "test": "NODE_ENV=test jest",
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "next": "^5.0.0",

@@ -2,8 +2,8 @@
   "name": "with-zones-blog",
   "version": "1.0.0",
   "scripts": {
-    "build": "next build",
-    "start": "next start -p 5000"
+    "build": "node init && next build",
+    "start": "node init && next start -p 5000"
   },
   "dependencies": {
     "next": "latest",
