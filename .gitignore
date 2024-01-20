@@ -53,3 +53,4 @@ test-timings.json
 *.tsbuildinfo
 .swc/
 .turbo
+config.bat

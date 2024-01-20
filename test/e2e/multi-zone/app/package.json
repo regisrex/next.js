@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node server.js",
-    "build": "yarn next build apps/host && yarn next build apps/guest",
-    "start": "NODE_ENV=production node server.js"
+    "dev": "node init && node server.js",
+    "build": "node init && yarn next build apps/host && yarn next build apps/guest",
+    "start": "node init && NODE_ENV=production node server.js"
   },
   "dependencies": {
     "@types/react": "18.0.28",

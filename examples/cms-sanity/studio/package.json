@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "start": "sanity dev",
-    "dev": "sanity dev",
-    "build": "sanity build",
+    "start": "node init && sanity dev",
+    "dev": "node init && sanity dev",
+    "build": "node init && sanity build",
     "cors:add": "npx sanity cors add",
     "deploy": "sanity deploy",
     "prestart": "npm run env",
